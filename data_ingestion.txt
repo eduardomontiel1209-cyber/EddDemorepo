@@ -1,10 +1,1 @@
 Hey , I am ingesting the data in this file.
-<<<<<<< HEAD
-<<<<<<< HEAD
-Master here baby, let me also contribute to the project.
-=======
-Mon here, I am ingesting real time data.
->>>>>>> feature_mon_1
-=======
-Mon here, I am ingesting real time data.
->>>>>>> feature_mon_1
